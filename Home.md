@@ -6,6 +6,6 @@ Zuerst müssen alle Klassen des src-Verzeichnisses included werden. Dann sollten
 + [Ausgabe](Ausgabe auf der Console)
 + [Farben](Farben ändern)
 
-## Kommandos
+## Kommandos - Erstellen von benutzerdefinierten Kommandos
 + [Kommandos](Kommandos)
 + [Beispiel](Beispiel)
