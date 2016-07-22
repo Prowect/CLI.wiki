@@ -2,6 +2,10 @@
 
 Zuerst müssen alle Klassen des src-Verzeichnisses included werden. Dann sollten die Klassen unter der Verwendung des richtigen Namespaces verfügbar sein.
 
-## Verwendung
-+ [Console](Console)
+## Console
++ [Ausgabe](Ausgabe auf der Console)
++ [Farben](Farben ändern)
+
+## Kommandos
 + [Kommandos](Kommandos)
++ [Beispiel](Beispiel)
