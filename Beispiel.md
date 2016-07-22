@@ -1,5 +1,3 @@
-## Beispiel
-
 ```php
 <?php
 
