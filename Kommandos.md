@@ -1,5 +1,3 @@
-## Kommandos
-
 Es besteht die Möglichkeit benutzerdefinierte Kommandos für die Konsole zu erstellen.
 Hierfür definiert man eine Klasse die das `ICommand`-Interface implementiert.
 
