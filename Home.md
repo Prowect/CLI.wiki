@@ -1,6 +1,6 @@
 ## Console
 + [Ausgabe](Ausgabe auf der Console)
-+ [Farben](Farben ändern)
++ [Farben](Farben)
 
 ## Kommandos
 + [Kommandos](Kommandos)
